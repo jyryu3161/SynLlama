@@ -1,0 +1,2 @@
+name,smarts
+chlorination,"[C:1]-[H].[Cl:2]-[Cl:3]>>[C:1]-[Cl:2].[H]-[Cl:3]"
